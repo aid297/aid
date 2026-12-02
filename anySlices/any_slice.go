@@ -554,7 +554,7 @@ func (my *AnySlice[T]) Unique() AnySlicer[T] {
 	return my
 }
 
-// RemoveByIndexes 根据索引删除元素
+// RemoveByIndex 根据索引删除元素
 func (my *AnySlice[T]) RemoveByIndex(indexes ...int) AnySlicer[T] {
 	if len(indexes) == 0 {
 		return my
